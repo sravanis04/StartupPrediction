@@ -1,0 +1,2 @@
+# StartupPrediction
+Prosperity Prognosticator – Machine Learning  for Startup Success Prediction
